@@ -2,12 +2,12 @@
   
  ${\textsf{\color{#ddac53}I let you know me, see me. I gave you a rare gift, but you didn’t want it.}}$ 
    
-⠀⠀⠀⠀⠀⠀⠀⠀⠀<img width="250" height="400" alt="Untitled1_20260728082726" src="https://github.com/user-attachments/assets/525849d8-7b17-4d80-9a39-b6464d73bbb4" />
+⠀⠀⠀⠀⠀⠀⠀<img width="250" height="400" alt="Untitled1_20260728082726" src="https://github.com/user-attachments/assets/525849d8-7b17-4d80-9a39-b6464d73bbb4" />
 
 
 
  
-⠀⠀⠀⠀⠀⠀⠀<img width="300" height="35" alt="ezgif-3-3348896d1b" src="https://github.com/user-attachments/assets/469b1d92-f2fe-4e2e-bf38-cc6892932e18" />
+⠀⠀⠀⠀⠀<img width="300" height="35" alt="ezgif-3-3348896d1b" src="https://github.com/user-attachments/assets/469b1d92-f2fe-4e2e-bf38-cc6892932e18" />
  
 
  ${\textsf{\color{#ddac53}Do you believe you could change me, the way i've changed you}}$ 
