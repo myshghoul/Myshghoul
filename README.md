@@ -1,4 +1,4 @@
-<p align="left"> <img src="https://komarev.com/ghpvc/?username=myshghoul&label=%20♡&color=ddac53&style=flat" alt="myshghoul" /> </p>
+<p align="left"> <img src="https://komarev.com/ghpvc/?username=myshghoul&label=%20☣︎&color=ddac53&style=flat" alt="myshghoul" /> </p>
   
  ${\textsf{\color{#ddac53}I let you know me, see me. I gave you a rare gift, but you didn’t want it.}}$ 
    
