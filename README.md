@@ -7,7 +7,7 @@
 ⠀⠀  ${\textsf{\color{#E6DBC7}Do you believe you could change me, the way i've changed you}}$ 
 
 
-⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀<img width="200" height="200" alt="tim" src="https://github.com/user-attachments/assets/71d44506-2418-477b-8059-2f5f6dc24143" />
+⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀
 
 
 
