@@ -2,7 +2,8 @@
   
  ${\textsf{\color{#E6DBC7}I let you know me, see me. I gave you a rare gift, but you didn’t want it.}}$ 
    
-⠀⠀⠀⠀⠀⠀⠀<img width="400" height="400" alt="ringo" src="https://github.com/user-attachments/assets/e6b03c11-8f9d-4baa-b64d-45ab230c5ee1" />
+⠀⠀⠀⠀⠀⠀⠀<img width="400" height="400" alt="ringo" src="https://github.com/user-attachments/assets/bff7d6cb-5cd1-448b-b59c-403c133ad7d9" />
+
 
 ⠀⠀  ${\textsf{\color{#E6DBC7}Do you believe you could change me, the way i've changed you}}$ 
 
